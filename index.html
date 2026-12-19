@@ -165,20 +165,20 @@
     color:var(--green);
     text-shadow:0 0 3px rgba(60,248,0,0.45);
     font-family:'Fallout';
-    animation:crawl 96.4s linear infinite;
+    animation:crawl 97.9s linear infinite;
   }
   .crawl-block{ position:relative; }
   /* Loop math: the two numbers below (block spacing and the keyframe's "to"
      translateY) must always be equal in magnitude -- that's what makes the
      two duplicated .crawl-block copies line up seamlessly. That shared
      value must also exceed the actual content height (last item's bottom
-     edge, currently ~2997px) by a healthy margin (~40px+), or the last
+     edge, currently ~3049px) by a healthy margin (~40px+), or the last
      line snaps back before it finishes scrolling past the top of the CRT
      screen -- it "vanishes" mid-scroll right as the next block's logo
      enters. When adding/removing credits lines, recompute both numbers
      from the new content height, and keep the animation-duration in sync
      so scroll speed stays constant (speed = spacing / duration). */
-  .crawl-block + .crawl-block{ position:absolute; top:3403px; left:0; width:100%; }
+  .crawl-block + .crawl-block{ position:absolute; top:3455px; left:0; width:100%; }
   .crawl-track div{
     position:absolute;
     left:0;
@@ -186,7 +186,7 @@
   }
   @keyframes crawl{
     from{ transform:translateY(470px); }
-    to{ transform:translateY(-2933px); }
+    to{ transform:translateY(-2985px); }
   }
 
   .glow{ text-shadow:0 0 6px var(--green), 0 0 16px rgba(60,248,0,0.6); }
@@ -206,12 +206,12 @@
   .l-voiceactors{ top:304px; font-size:11px; letter-spacing:3px; opacity:0.7; }
   .l-role{ font-size:10px; letter-spacing:1.5px; opacity:0.6; }
   .l-actor{ font-size:14px; opacity:0.95; }
-  .l-special{ top:2881px; font-size:11px; letter-spacing:3px; opacity:0.7; }
+  .l-special{ top:2933px; font-size:11px; letter-spacing:3px; opacity:0.7; }
   .l-thanks{ font-size:14px; opacity:0.95; }
-  .l-holodisks{ top:2398px; font-size:11px; letter-spacing:3px; opacity:0.7; }
-  .l-qa{ top:2596px; font-size:11px; letter-spacing:3px; opacity:0.7; }
-  .l-writing{ top:2691px; font-size:11px; letter-spacing:3px; opacity:0.7; }
-  .l-art{ top:2764px; font-size:11px; letter-spacing:3px; opacity:0.7; }
+  .l-holodisks{ top:2450px; font-size:11px; letter-spacing:3px; opacity:0.7; }
+  .l-qa{ top:2648px; font-size:11px; letter-spacing:3px; opacity:0.7; }
+  .l-writing{ top:2743px; font-size:11px; letter-spacing:3px; opacity:0.7; }
+  .l-art{ top:2816px; font-size:11px; letter-spacing:3px; opacity:0.7; }
 
   /* Date/time readout, positioned using the original Pip-Boy engine's
      digit-slot coordinates so it lines up with the device's LCD strip. */
@@ -449,33 +449,36 @@
           <div class="l-role" style="top:2339px;">QUARTERMASTER</div>
           <div class="l-actor" style="top:2354px;">Cobraxys</div>
 
+          <div class="l-role" style="top:2391px;">WOODY</div>
+          <div class="l-actor" style="top:2406px;">Rat Sandwich</div>
+
           <div class="l-holodisks">HOLODISKS</div>
-          <div class="l-role" style="top:2433px;">WESTIN'S HOLODISK</div>
-          <div class="l-actor" style="top:2448px;">itsDashStar</div>
+          <div class="l-role" style="top:2485px;">WESTIN'S HOLODISK</div>
+          <div class="l-actor" style="top:2500px;">itsDashStar</div>
 
-          <div class="l-role" style="top:2485px;">MILITARY BASE LEVEL 2</div>
-          <div class="l-actor" style="top:2500px;">Enrico Leone</div>
+          <div class="l-role" style="top:2537px;">MILITARY BASE LEVEL 2</div>
+          <div class="l-actor" style="top:2552px;">Enrico Leone</div>
 
-          <div class="l-role" style="top:2537px;">WORD LIST</div>
-          <div class="l-actor" style="top:2552px;">Lapo Riccardi</div>
+          <div class="l-role" style="top:2589px;">WORD LIST</div>
+          <div class="l-actor" style="top:2604px;">Lapo Riccardi</div>
 
           <div class="l-qa">QUALITY ASSURANCE</div>
-          <div class="l-thanks" style="top:2624px;">C. Jared Castor</div>
-          <div class="l-thanks" style="top:2646px;">LebronJane</div>
+          <div class="l-thanks" style="top:2676px;">C. Jared Castor</div>
+          <div class="l-thanks" style="top:2698px;">LebronJane</div>
 
           <div class="l-writing">ADDITIONAL WRITING</div>
-          <div class="l-thanks" style="top:2719px;">C. Jared Castor</div>
+          <div class="l-thanks" style="top:2771px;">C. Jared Castor</div>
 
           <div class="l-art">ART</div>
-          <div class="l-thanks" style="top:2792px;">Milky Shakester - Fallout Font</div>
-          <div class="l-thanks" style="top:2814px;">Jaqinta - Fallout 2 Font Editor</div>
-          <div class="l-thanks" style="top:2836px;">medicaledical - Sacred Head 3D Model</div>
+          <div class="l-thanks" style="top:2844px;">Milky Shakester - Fallout Font</div>
+          <div class="l-thanks" style="top:2866px;">Jaqinta - Fallout 2 Font Editor</div>
+          <div class="l-thanks" style="top:2888px;">medicaledical - Sacred Head 3D Model</div>
 
           <div class="l-special">SPECIAL THANKS</div>
-          <div class="l-thanks" style="top:2911px;">Goat_Boy - Talking Heads Mod</div>
-          <div class="l-thanks" style="top:2933px;">Black_Electric - THAT Mod</div>
-          <div class="l-thanks" style="top:2955px;">No Mutants Allowed Forum</div>
-          <div class="l-thanks" style="top:2977px;">The Fallout 2 Community</div>
+          <div class="l-thanks" style="top:2963px;">Goat_Boy - Talking Heads Mod</div>
+          <div class="l-thanks" style="top:2985px;">Black_Electric - THAT Mod</div>
+          <div class="l-thanks" style="top:3007px;">No Mutants Allowed Forum</div>
+          <div class="l-thanks" style="top:3029px;">The Fallout 2 Community</div>
         </div>
 
         <div class="crawl-block">
@@ -608,33 +611,36 @@
           <div class="l-role" style="top:2339px;">QUARTERMASTER</div>
           <div class="l-actor" style="top:2354px;">Cobraxys</div>
 
+          <div class="l-role" style="top:2391px;">WOODY</div>
+          <div class="l-actor" style="top:2406px;">Rat Sandwich</div>
+
           <div class="l-holodisks">HOLODISKS</div>
-          <div class="l-role" style="top:2433px;">WESTIN'S HOLODISK</div>
-          <div class="l-actor" style="top:2448px;">itsDashStar</div>
+          <div class="l-role" style="top:2485px;">WESTIN'S HOLODISK</div>
+          <div class="l-actor" style="top:2500px;">itsDashStar</div>
 
-          <div class="l-role" style="top:2485px;">MILITARY BASE LEVEL 2</div>
-          <div class="l-actor" style="top:2500px;">Enrico Leone</div>
+          <div class="l-role" style="top:2537px;">MILITARY BASE LEVEL 2</div>
+          <div class="l-actor" style="top:2552px;">Enrico Leone</div>
 
-          <div class="l-role" style="top:2537px;">WORD LIST</div>
-          <div class="l-actor" style="top:2552px;">Lapo Riccardi</div>
+          <div class="l-role" style="top:2589px;">WORD LIST</div>
+          <div class="l-actor" style="top:2604px;">Lapo Riccardi</div>
 
           <div class="l-qa">QUALITY ASSURANCE</div>
-          <div class="l-thanks" style="top:2624px;">C. Jared Castor</div>
-          <div class="l-thanks" style="top:2646px;">LebronJane</div>
+          <div class="l-thanks" style="top:2676px;">C. Jared Castor</div>
+          <div class="l-thanks" style="top:2698px;">LebronJane</div>
 
           <div class="l-writing">ADDITIONAL WRITING</div>
-          <div class="l-thanks" style="top:2719px;">C. Jared Castor</div>
+          <div class="l-thanks" style="top:2771px;">C. Jared Castor</div>
 
           <div class="l-art">ART</div>
-          <div class="l-thanks" style="top:2792px;">Milky Shakester - Fallout Font</div>
-          <div class="l-thanks" style="top:2814px;">Jaqinta - Fallout 2 Font Editor</div>
-          <div class="l-thanks" style="top:2836px;">medicaledical - Sacred Head 3D Model</div>
+          <div class="l-thanks" style="top:2844px;">Milky Shakester - Fallout Font</div>
+          <div class="l-thanks" style="top:2866px;">Jaqinta - Fallout 2 Font Editor</div>
+          <div class="l-thanks" style="top:2888px;">medicaledical - Sacred Head 3D Model</div>
 
           <div class="l-special">SPECIAL THANKS</div>
-          <div class="l-thanks" style="top:2911px;">Goat_Boy - Talking Heads Mod</div>
-          <div class="l-thanks" style="top:2933px;">Black_Electric - THAT Mod</div>
-          <div class="l-thanks" style="top:2955px;">No Mutants Allowed Forum</div>
-          <div class="l-thanks" style="top:2977px;">The Fallout 2 Community</div>
+          <div class="l-thanks" style="top:2963px;">Goat_Boy - Talking Heads Mod</div>
+          <div class="l-thanks" style="top:2985px;">Black_Electric - THAT Mod</div>
+          <div class="l-thanks" style="top:3007px;">No Mutants Allowed Forum</div>
+          <div class="l-thanks" style="top:3029px;">The Fallout 2 Community</div>
         </div>
       </div>
      </div>
